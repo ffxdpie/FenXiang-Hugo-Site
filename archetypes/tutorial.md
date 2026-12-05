@@ -3,7 +3,8 @@ title: "{{ replace .File.ContentBaseName `-` ` ` | title }}"
 date: {{ .Date }}
 lastmod: {{ .Date }}
 author: "Fen Xiang"
-description: "这是一篇新教程"
+description: ""
+summary: ""
 showToc: true
 TocOpen: true
 draft: true #发布时变为false

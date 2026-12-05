@@ -1,12 +1,18 @@
-+++
-date = '{{ .Date }}'
-draft = true
-title = '{{ replace .File.ContentBaseName "-" " " | title }}'
-categories = ["教程"]
-tags = ["acme"]
-
-[cover]
-image = "https://raw.githubusercontent.com/ffxdpie/blog/main/fx/image-20250525225810163.png"
-alt = '{{ replace .File.ContentBaseName "-" " " | title }}'
-relative = false
-+++
+---
+title: "{{ replace .File.ContentBaseName "-" " " | title }}"
+date: {{ .Date }}
+lastmod: {{ .Date }}
+draft: true
+author: "Fen Xiang"
+description: ""
+summary: ""
+showToc: true
+TocOpen: false
+categories:
+  - "技术笔记"
+tags: []
+cover:
+  image: ""
+  alt: ""
+  relative: false
+---

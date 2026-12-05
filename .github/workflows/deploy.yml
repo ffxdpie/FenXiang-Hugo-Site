@@ -11,7 +11,7 @@ jobs:
     steps:
       # 第一步：拉取代码，必须开启 submodules
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
         with:
           submodules: recursive  # 递归拉取子模块，确保主题文件夹不为空
           fetch-depth: 0         # 获取完整历史以支持 GitInfo
@@ -20,7 +20,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.160.1'
           extended: true         # 很多主题（如 PaperMod）需要 extended 版本
 
       # 第三步：构建静态页面
