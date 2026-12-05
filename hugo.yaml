@@ -34,9 +34,6 @@ languages:
       series: series
     menu:
       main:
-        - name: 教程
-          url: tutorial/
-          weight: 2
         - name: 归档
           url: archives/
           weight: 1
