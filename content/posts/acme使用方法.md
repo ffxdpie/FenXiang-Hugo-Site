@@ -7,15 +7,12 @@ categories:
   - "教程"
 tags:
   - "acme"
-cover:
-    image: "https://raw.githubusercontent.com/ffxdpie/blog/main/fx/image-20250525225810163.png"
-    alt: "acme使用方法"
-    relative: false
+
 ---
 
 [acme.sh Github地址](https://github.com/acmesh-official/acme.sh/wiki/%E8%AF%B4%E6%98%8E)
 
-![image-20250525225810163](https://raw.githubusercontent.com/ffxdpie/blog/main/fx/image-20250525225810163.png)
+![image-20250525225810163](/images/image-20250525225810163.png)
 
 ###### 1.申请证书
 

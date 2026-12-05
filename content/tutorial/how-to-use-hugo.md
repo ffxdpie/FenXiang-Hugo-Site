@@ -14,7 +14,7 @@ categories:
 tags:
   - "新手入门"
 cover:
-  image: "https://raw.githubusercontent.com/ffxdpie/blog/main/fx/default.jpg"
+  image: "/images/栗子.jpg"
   alt: "教程封面"
   relative: false
 searchHidden: false

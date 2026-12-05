@@ -6,10 +6,6 @@ categories:
   - "教程"
 tags:
   - "Windows常见问题"
-cover:
-    image: "https://raw.githubusercontent.com/ffxdpie/blog/main/fx/查看版本号.png"
-    alt: "在win10上安装windows商店上不能安装的应用"
-    relative: false
 ---
 
 # 关于在win10上安装win11商店apple music体验版的方法
@@ -39,13 +35,13 @@ cover:
 
 回到软件详情页，找到软件系统要求，
 
-<img src="https://raw.githubusercontent.com/ffxdpie/blog/main/fx/查看版本号.png" alt="查看版本号" />
+<img src="/images/查看版本号.png" alt="查看版本号" />
 
 复制要求的系统版号并在记事本中搜索（ctrl+F）
 
 更改10.0.*****.0中间那串就行
 
-<img src="https://raw.githubusercontent.com/ffxdpie/blog/main/fx/修改版本号.png" alt="修改版本号" />
+<img src="/images/修改版本号.png" alt="修改版本号" />
 
 在设置中找到自己电脑的系统版号，将刚刚搜索的软件要求系统版号修改为自己的系统版号
 

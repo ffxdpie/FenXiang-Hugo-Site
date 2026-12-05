@@ -37,6 +37,10 @@ languages:
         - name: 归档
           url: archives/
           weight: 1
+        - name: 教程
+          identifier: tutorial-menu
+          url: tutorial/
+          weight: 2
         - name: 搜索
           url: search/
           weight: 6

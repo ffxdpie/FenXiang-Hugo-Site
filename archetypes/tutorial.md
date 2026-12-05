@@ -6,31 +6,51 @@ author: "Fen Xiang"
 description: ""
 summary: ""
 showToc: true
-TocOpen: true
-draft: true #发布时变为false
+TocOpen: false
+draft: true
 hidemeta: false
 comments: false
 categories:
   - "教程"
-tags:
-  - "新手入门"
+tags: []
 cover:
-  image: "https://raw.githubusercontent.com/ffxdpie/blog/main/fx/default.jpg"
-  alt: "教程封面"
+  image: ""
+  alt: ""
   relative: false
 searchHidden: false
 ---
 
-## 学习目标
-- 目标 1
+## 适用范围
+
+说明本教程适用的软件版本、系统或使用场景。
 
 ## 准备工作
+
+- 前置条件：
+- 所需工具：
+
+## 操作步骤
+
+### 第一步：填写步骤名称
+
+说明操作内容和预期结果。
+
+### 第二步：填写步骤名称
+
+说明操作内容和预期结果。
+
+## 验证结果
+
+说明如何确认操作成功。
+
+## 常见问题
+
+记录可能遇到的问题及解决方法。
+
+## 参考资料
+
 - 
 
-## 核心步骤
-
-### 第一步：
-
-### 第二步：
-
 ## 总结
+
+概括本教程完成的内容。
