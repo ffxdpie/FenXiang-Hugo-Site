@@ -1,16 +1,16 @@
-+++
-date = '2026-12-05T15:33:08+08:00'
-draft = false
-title = 'B站批量取消关注'
+---
+date: 2026-12-05T15:33:08+08:00
+draft: false
+title: "B站批量取消关注"
 categories:
   - "教程"
 tags:
   - "B站"
 cover:
-    image: "https://raw.githubusercontent.com/ffxdpie/blog/main/fx/image-20250525225810163.png"
-    alt: "B站批量取消关注"
-    relative: false
-+++
+  image: "https://raw.githubusercontent.com/ffxdpie/blog/main/fx/image-20250525225810163.png"
+  alt: "B站批量取消关注"
+  relative: false
+---
 #### 一、打开网页版个人中心关注列表
 
 １、选中想要取关的分组列表，默认全部关注列表
