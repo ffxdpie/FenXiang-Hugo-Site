@@ -11,7 +11,7 @@ jobs:
     steps:
       # 第一步：拉取代码，必须开启 submodules
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           submodules: recursive  # 递归拉取子模块，确保主题文件夹不为空
           fetch-depth: 0         # 获取完整历史以支持 GitInfo
